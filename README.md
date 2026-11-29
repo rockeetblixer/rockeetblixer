@@ -3,7 +3,7 @@
   <img src="https://files.catbox.moe/4rgon7.webp" alt="b" width="600">
 </div>
 
-<p align="center">$\color{#7fc42f}{\text{          ︶︶. R0CKET    /    0NE - ANY PRONOUNS. ୭ TREE X BLACK HOLE CEO ｡˃ ▿ ˂｡꒱ྀི }}$</p> <p align="center">$\color{#82d128}{\text{      ★ DON'T int with me if you hate tree, black hole and astrobiology!}}$</p>
+<p align="center">$\color{#121c08}{\text{          ︶︶. R0CKET    /    0NE - ANY PRONOUNS. ୭ TREE X BLACK HOLE CEO ｡˃ ▿ ˂｡꒱ྀི }}$</p> <p align="center">$\color{#82d128}{\text{      ★ DON'T int with me if you hate tree, black hole and astrobiology!}}$</p>
 
 <p align="center">
 <a href="https://r0cket.atabook.org/" style="color: #000000;"> atabook</a> ⠀ 
