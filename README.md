@@ -11,5 +11,5 @@
 <a href="https://pronouns.cc/@astr0biologyy_" style="color: #000000;"> pronouns cc</a>
 </p>
 
-<p align="center">$\color{#528a12}{\text{       ★ "Do you hate me, Three? , because I...."}}$</p> 
+<p align="center">$\color{#121c08}{\text{       ★ "Do you hate me, Three? , because I...."}}$</p> 
   
